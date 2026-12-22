@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Політика конфіденційності — Ezon Runner</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; background: #faf8f5; }
+    h1, h2 { color: #3d2b1f; }
+    hr { border: none; border-top: 1px solid #d4c8bc; margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <h1>Політика конфіденційності — Ezon Runner (Ezon Interactive)</h1>
+  <p><strong>Останнє оновлення:</strong> 22 грудня 2026 року</p>
+  <p>Ця політика описує, як мобільна гра <strong>Ezon Runner</strong> (розробник: <strong>Ezon Interactive</strong>) працює з даними користувачів.</p>
+
+  <h2>1. Які дані збираються</h2>
+  <p>Гра не вимагає реєстрації з ім’ям, адресою чи номером телефону. Для покращення гри та показу реклами використовуються сторонні сервіси Google:</p>
+  <ul>
+    <li><strong>Firebase / Google Analytics 4:</strong> знеособлена аналітика ігрових подій (тривалість сесії, забіги, тип перешкод при програші, діапазони рекордів, використання колеса фортуни).</li>
+    <li><strong>Google AdMob:</strong> рекламні ідентифікатори та дані, необхідні для показу реклами та дотримання вимог згоди (UMP).</li>
+  </ul>
+
+  <h2>2. Згода та керування конфіденційністю</h2>
+  <p>Для користувачів із регіонів, де потрібна згода на обробку рекламних даних (зокрема ЄЕЗ/ЄС), гра запитує вибір через форму Google UMP. Ви можете будь-коли змінити свій вибір через кнопку <strong>«Конфіденційність»</strong> у налаштуваннях гри.</p>
+
+  <h2>3. Політики третіх сторін</h2>
+  <ul>
+    <li><a href="https://policies.google.com/privacy" target="_blank">Політика конфіденційності Google</a></li>
+    <li><a href="https://support.google.com/admob/answer/6128543" target="_blank">Google AdMob</a></li>
+    <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Analytics</a></li>
+  </ul>
+
+  <h2>4. Контакти</h2>
+  <p>З питань конфіденційності звертайтеся на електронну пошту: <strong>ezon.interactive@gmail.com</strong></p>
+
+  <hr>
+
+  <h1>Privacy Policy — Ezon Runner (Ezon Interactive)</h1>
+  <p><strong>Last updated:</strong> December 22, 2026</p>
+  <p>This Privacy Policy describes how the mobile game <strong>Ezon Runner</strong> (developed by <strong>Ezon Interactive</strong>) handles user data.</p>
+
+  <h2>1. Information We Collect</h2>
+  <p>The game does not require personal registration (name, physical address, or phone number). We use third-party Google services for analytics and advertising:</p>
+  <ul>
+    <li><strong>Firebase / Google Analytics 4:</strong> anonymized gameplay events (session duration, runs, obstacle type on defeat, score/record buckets, wheel spins).</li>
+    <li><strong>Google AdMob:</strong> advertising identifiers and technical data used to serve ads and respect user consent (UMP).</li>
+  </ul>
+
+  <h2>2. Consent &amp; Privacy Choices</h2>
+  <p>Where required by law (such as EEA/EU), the game asks for consent via Google UMP. You can review or change your privacy choices anytime using the <strong>Privacy</strong> button in the game settings.</p>
+
+  <h2>3. Third-Party Policies</h2>
+  <ul>
+    <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+    <li><a href="https://support.google.com/admob/answer/6128543" target="_blank">Google AdMob</a></li>
+    <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Analytics</a></li>
+  </ul>
+
+  <h2>4. Contact Us</h2>
+  <p>If you have any questions about this Privacy Policy, contact us at: <strong>ezon.interactive@gmail.com</strong></p>
+</body>
+</html>
